@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Jardim dos Pães | Padaria e confeitaria em Campos dos Goytacazes</title><meta name="description" content="Padaria e confeitaria na Av. Tancredo Neves, Campos dos Goytacazes. Mousses, doces, salgados, taças e cestas de presente.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--cacau:#2b1710;--fita:#b3202a;--coco:#e0a640;--creme:#faf1e1;--papel:#f1e2c8;--tx:#2b1710}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Mulish,sans-serif;background:var(--creme);color:var(--tx);font-size:17px;line-height:1.6;padding-bottom:80px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Roboto Slab',serif;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+section,header,footer{padding:72px 22px}
+.in{max-width:1120px;margin:0 auto}
+.lab{display:inline-block;font:700 13px Mulish;letter-spacing:.16em;text-transform:uppercase;color:var(--fita);margin-bottom:14px}
+.ped .lab,.frase .lab{color:var(--coco)}
+h2{font-size:clamp(32px,8vw,56px);margin-bottom:20px}
+.bt,.env{display:inline-block;background:var(--fita);color:#fff;font:700 16px Mulish;padding:15px 26px;border-radius:4px;text-decoration:none;min-height:48px}
+.bt.clr{background:var(--coco);color:var(--cacau)}
+.pic{overflow:hidden;background:var(--papel)}.pic img{width:100%;height:100%;object-fit:cover}
+/* topo */
+.top{padding:0;background:var(--cacau);color:var(--creme)}
+.top .foto{aspect-ratio:4/5;max-height:80vh;width:100%}.top .foto img{width:100%;height:100%;object-fit:cover}
+.top .box{padding:40px 22px 56px;position:relative}
+.top .box:before{content:"";position:absolute;left:0;right:0;top:-14px;height:28px;background:var(--fita)}
+.top h1{font-size:clamp(40px,11vw,84px);margin:14px 0 18px}
+.top h1 em{font-style:normal;color:var(--coco)}
+.top p{max-width:520px;margin-bottom:26px;opacity:.92}
+.top .acts{display:flex;gap:12px;flex-wrap:wrap}
+.top .in{display:grid;grid-template-columns:minmax(0,1fr)}
+.nota{background:var(--fita);color:#fff;padding:26px 22px;text-align:center;font:600 20px 'Roboto Slab',serif}
+.nota b{font-size:34px}
+/* vitrine */
+.vit .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:32px}
+.it{background:#fff;border-top:6px solid var(--fita);box-shadow:0 2px 0 var(--papel)}
+.it .pic{aspect-ratio:5/6}
+.it .tx{padding:24px 22px 28px;position:relative}
+.it .n{font:800 15px 'Roboto Slab';color:var(--fita)}
+.it h3{font-size:30px;margin:6px 0 10px}.it p{margin-bottom:20px}
+/* frase */
+.frase{background:var(--cacau);color:var(--creme);text-align:center}
+.frase p{font:800 clamp(28px,7vw,52px)/1.2 'Roboto Slab',serif;max-width:900px;margin:0 auto}
+.frase p span{color:var(--coco)}
+/* ocasiões */
+.oc .lista{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:26px;border-top:2px solid var(--cacau)}
+.oc .lista div{padding:22px 0;border-bottom:2px solid var(--cacau)}
+.oc h3{font-size:24px;margin-bottom:6px}
+.oc .big{margin-top:34px;aspect-ratio:4/5}
+/* loja */
+.loja{background:var(--papel)}
+.loja .pic{aspect-ratio:4/3;margin:26px 0}
+.loja address{font-style:normal;font-weight:700;font-size:20px;margin-bottom:20px}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .pic{aspect-ratio:3/4}.gal .pic.w{grid-column:1/-1;aspect-ratio:4/3}
+/* depoimentos */
+.dep{background:var(--fita);color:#fff}
+.dep .lab{color:#ffd9a0}
+.dep figure{background:var(--creme);color:var(--tx);padding:26px 22px;margin-top:16px;border-left:8px solid var(--coco)}
+.dep blockquote{font:600 19px/1.5 'Roboto Slab',serif;margin-bottom:12px}
+.dep figcaption{font-weight:700}.dep figcaption span{font-weight:400;opacity:.7}
+/* pedido */
+.ped{background:var(--cacau);color:var(--creme)}
+.ped form{background:var(--creme);color:var(--tx);padding:26px 22px;margin-top:26px}
+.ped fieldset{border:0;padding:0;margin-bottom:18px}.ped legend{font:800 22px 'Roboto Slab';margin-bottom:12px}
+.ped fieldset label{display:block;padding:14px 16px;border:2px solid var(--papel);margin-bottom:8px;background:#fff;color:var(--tx)}
+.ped label:has(input[type=checkbox]:checked){background:var(--cacau);color:var(--creme);border-color:var(--cacau)}
+.ped label:has(:focus-visible){outline:3px solid var(--coco)}
+.ped input[type=checkbox]{margin-right:10px;accent-color:var(--coco)}
+.ped input[type=text]{width:100%;padding:14px;border:2px solid var(--papel);font:inherit;margin:6px 0 16px}
+.ped [data-msg]{background:var(--papel);padding:14px;margin-bottom:18px;font-size:15px;color:var(--tx)}
+.ped .env{display:block;text-align:center}
+/* dúvidas */
+details{border-bottom:2px solid var(--cacau);padding:18px 0}
+summary{font:800 20px 'Roboto Slab';cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary:after{content:"+";color:var(--fita)}details[open] summary:after{content:"−"}
+details p{margin-top:10px}
+/* horário */
+.hor{background:var(--papel)}
+.hor ul{list-style:none;padding:0;margin:20px 0 28px;max-width:520px}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--cacau)}
+footer{background:var(--cacau);color:var(--creme);padding:44px 22px 120px;font-size:15px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:820px){
+ .top .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .top .foto{aspect-ratio:auto;max-height:none;height:100%;min-height:90vh;order:2}
+ .top .box{padding:80px 56px;align-self:center}.top .box:before{display:none}
+ .vit .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.it:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ .oc .lista{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;border-top:0}.oc .lista div{border-top:2px solid var(--cacau)}
+ .oc .big{aspect-ratio:16/9}
+ .gal .g{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .pic.w{grid-column:span 2}
+ .dep .ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .fixo{display:none}body{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="top"><div class="foto"><img src="img/mousse.jpg" alt="Mousse de chocolate com chantilly" width="1080" height="1080"></div>
+<div class="box"><div class="in"><div><span class="lab" data-abre="0" style="color:var(--coco)">Padaria e confeitaria · Campos dos Goytacazes</span>
+<h1 data-abre="1">Doce, salgado e pão <em>de todo dia.</em></h1>
+<p data-abre="2">Mousse, doce de coco, taça de sobremesa, salgados e cestas de presente. Escolha o que quer e peça pelo WhatsApp.</p>
+<div class="acts" data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt clr" href="#vitrine">Ver a vitrine</a></div></div></div></div></header>
+<div class="nota">Nota <b>4,6</b> no Google · 327 avaliações</div>
+<section class="vit" id="vitrine"><div class="in"><span class="lab">A vitrine</span><h2>O que sai do balcão</h2><p>Cinco jeitos de começar o pedido. Toque em um e a mensagem já vai pronta.</p><div class="grid"><article class="it" data-entra="sobe"><div class="pic"><img src="img/mousse-detalhe.jpg" alt="Mousse de chocolate" loading="lazy" width="1000" height="1200"></div><div class="tx"><span class="n">01</span><h3>Mousse de chocolate</h3><p>Camadas de mousse com cobertura de chocolate e chantilly. Para fechar o almoço de domingo ou levar de presente.</p><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20mousse%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/coco-detalhe.jpg" alt="Doce de coco" loading="lazy" width="1000" height="1200"></div><div class="tx"><span class="n">02</span><h3>Doce de coco</h3><p>Bolinho dourado coberto de coco ralado. Combina com o café da tarde.</p><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20doce%20de%20coco.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/salgados.jpg" alt="Salgados" loading="lazy" width="1000" height="1200"></div><div class="tx"><span class="n">03</span><h3>Salgados</h3><p>Os salgados da vitrine, de enroladinho de presunto e queijo aos salgadinhos de festa. Para o lanche e para a mesa da comemoração.</p><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20pedir%20os%20salgados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/taca-detalhe.jpg" alt="Taça de sobremesa" loading="lazy" width="1000" height="1200"></div><div class="tx"><span class="n">04</span><h3>Taça de sobremesa</h3><p>Creme, chantilly e morango na taça, com laço de fita. Sobremesa individual para quem quer adoçar o dia.</p><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20ta%C3%A7a%20de%20sobremesa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/cesta.jpg" alt="Cestas de presente" loading="lazy" width="1000" height="1200"></div><div class="tx"><span class="n">05</span><h3>Cestas de presente</h3><p>Cestas montadas para presentear no Dia das Mães e em outras datas. Pergunte pelas opções.</p><a data-btn class="bt" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20pedir%20uma%20cesta%20de%20presente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="frase"><div class="in"><p data-palavras>Para o lanche da manhã, o doce depois do almoço e o presente que ninguém espera.</p></div></section>
+<section class="oc"><div class="in"><span class="lab">Para cada ocasião</span><h2>Do café da tarde à data especial</h2>
+<div class="lista"><div><h3>No dia a dia</h3><p>Pão, salgado e um doce para acompanhar. Passe na Av. Tancredo Neves.</p></div><div><h3>Na mesa da família</h3><p>Mousse, taça e doce de coco para levar para casa e dividir.</p></div><div><h3>Para presentear</h3><p>Cestas de presente para o Dia das Mães e outras datas. Pergunte pelas opções.</p></div></div>
+<div class="pic big" data-entra="foto"><img src="img/cesta-detalhe.jpg" alt="Cesta de presente" loading="lazy" width="1000" height="1000"></div></div></section>
+<section class="loja"><div class="in"><span class="lab">A casa</span><h2>Fica no Parque Jardim Carioca</h2><address>Av. Tancredo Neves, 77<br>Parque Jardim Carioca · Campos dos Goytacazes, RJ</address><p>Aberta todos os dias, das 6h às 21h. Passe para ver a vitrine ou peça antes pelo WhatsApp.</p><div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Esquina da Av. Tancredo Neves onde fica a padaria" loading="lazy" width="1200" height="900"></div><a data-btn class="bt" href="https://maps.google.com/?cid=12255485694660497893" target="_blank" rel="noopener">Abrir no mapa</a></div></section>
+<section class="gal"><div class="in"><span class="lab">Galeria</span><h2>Mais da vitrine</h2><div class="g">
+<div class="pic w"><img src="img/salgados-vitrine.jpg" alt="Salgados na vitrine" loading="lazy" width="1000" height="750"></div>
+<div class="pic"><img src="img/mousse-topo.jpg" alt="Mousse com chantilly" loading="lazy" width="800" height="1000"></div>
+<div class="pic"><img src="img/coco.jpg" alt="Doce de coco" loading="lazy" width="800" height="1000"></div>
+<div class="pic"><img src="img/taca.jpg" alt="Taça de sobremesa" loading="lazy" width="800" height="1000"></div>
+<div class="pic"><img src="img/salgados-bolinhas.jpg" alt="Salgadinhos" loading="lazy" width="800" height="1000"></div>
+<div class="pic w"><img src="img/mousse-detalhe.jpg" alt="Mousse de chocolate" loading="lazy" width="1000" height="750"></div></div></div></section>
+<section class="dep"><div class="in"><span class="lab">Depoimentos</span><h2>Quem deu 5 estrelas</h2><div class="ds"><figure><blockquote>“Sempre que posso, paro para saborear essa deliciosa torta salgada. Espaço agradável.”</blockquote><figcaption>Diego B. <span>no Google</span></figcaption></figure><figure><blockquote>“Indico a refeição desse lugar. Almoço caseiro e gosto. A noite tem caldos e sou apaixonada no pão de creme deles. Aprovado!”</blockquote><figcaption>Larissa D. <span>no Google</span></figcaption></figure><figure><blockquote>“Comida gostosa e sempre frescas,  a noite tem caldo, mocotó, molho de cachorro quente tudo maravilhoso o pão é uma delícia e o atendimento maravilhoso, de primeira!!<br>Nota 1000”</blockquote><figcaption>Mary A. <span>no Google</span></figcaption></figure><figure><blockquote>“Sempre quando posso faço meu lanche por lá.”</blockquote><figcaption>Marisa V. <span>no Google</span></figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="in"><span class="lab">Monte o pedido</span><h2>Escolha e envie</h2><p>Marque o que quer e a mensagem sai pronta no WhatsApp. Valores e disponibilidade a casa responde na conversa.</p>
+<form data-pedido="5522996221149" data-oi="Oi, Jardim dos Pães! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Mousse de chocolate" checked>Mousse de chocolate</label><label><input type="checkbox" value="Doce de coco">Doce de coco</label><label><input type="checkbox" value="Salgados">Salgados</label><label><input type="checkbox" value="Taça de sobremesa">Taça de sobremesa</label><label><input type="checkbox" value="Cesta de presente">Cesta de presente</label><label><input type="checkbox" value="Pães">Pães</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Jardim dos Pães! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="env" href="https://wa.me/5522996221149" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A conversa já começa com o que você escolheu.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp. Os valores são passados na conversa.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp se a entrega chega ao seu endereço.</p></details>
+<details><summary>Qual o horário?</summary><p>Todos os dias, das 6h às 21h.</p></details>
+<details><summary>Dá para ir até a padaria?</summary><p>Dá. Fica na Av. Tancredo Neves, 77, no Parque Jardim Carioca.</p></details>
+<details><summary>Fazem cestas de presente?</summary><p>Sim, a vitrine já teve cestas de presente. Pergunte pelas opções do momento.</p></details></div></section>
+<section class="hor"><div class="in"><span class="lab">Horário e endereço</span><h2>Abertos todos os dias</h2><ul><li><span>Segunda</span><b>6h às 21h</b></li><li><span>Terça</span><b>6h às 21h</b></li><li><span>Quarta</span><b>6h às 21h</b></li><li><span>Quinta</span><b>6h às 21h</b></li><li><span>Sexta</span><b>6h às 21h</b></li><li><span>Sábado</span><b>6h às 21h</b></li><li><span>Domingo</span><b>6h às 21h</b></li></ul><p><b>Av. Tancredo Neves, 77</b><br>Parque Jardim Carioca · Campos dos Goytacazes, RJ<br>WhatsApp (22) 99622-1149</p></div></section>
+<footer>Jardim dos Pães · Padaria e confeitaria · Campos dos Goytacazes, RJ</footer>
+<a data-btn class="env fixo" id="fx" href="https://wa.me/5522996221149?text=Oi%2C%20Jardim%20dos%20P%C3%A3es%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
